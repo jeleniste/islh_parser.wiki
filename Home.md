@@ -8,7 +8,7 @@ Děkuji.
 
 ##Materiály a školení ke Qgisu
 
-Rád bych Vás upozornil na [výborně zpracované materiály](http://training.gismentors.eu/qgis-zacatecnik/) ke qgis v čestině od mých kolegů z [gimentors](http://www.gismentors.cz/) a s nimi související školení, které vám vřele doporučuji.
+Rád bych Vás upozornil na [výborně zpracované materiály](http://training.gismentors.eu/qgis-zacatecnik/) ke qgis v čestině od mých kolegů z [gimentors](http://www.gismentors.cz/) a s nimi související školení, které Vám vřele doporučuji.
 
 ##dotazy, zpětná vazba, hlášení chyb
 
