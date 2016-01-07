@@ -11,7 +11,16 @@ Pro správné fungování (repektive, pro jakékoliv fungování) jsou nezbytné
 
 Pokud je máte, měli byste být schopni v pythonové konzoli qgisu napsat `from lxml import etree` a `import simplejson` bez toho, aby konzole vyplodila jakoukoliv otravnou hlášku.
 
-Poté stačí pouze zašrtnout plugin v nabídce instalovaných pluginů a na horní konzoli by vám měla přibýt roztomilá ionka. ![ikonka](https://raw.githubusercontent.com/jeleniste/islh_parser/master/icon.png]
+Poté stačí pouze zašrtnout plugin v nabídce instalovaných pluginů a na horní konzoli by vám měla přibýt roztomilá ionka. 
+![ikonka](https://raw.githubusercontent.com/jeleniste/islh_parser/master/icon.png)
 
 
 ## Instalace na Windows
+
+Instalace na windows je poněkud zapeklitá. Problém je v pluginu lxml, který není úplně triviální do windows dostat. Existuje několik způsobů, jak plugin do windows dostat, nicméně, z různých důvodů, ne všechny vedou k úspěchu.
+
+Mě se osvědčil následující způsob:
+
+Qgis je nejvýhodnější nainstalovat pomocí [osgeo4w](https://trac.osgeo.org/osgeo4w/). Zároveň s qgisem nainstalujte také knihovnu libxml2 (lxml jsou pythoní bindingy do této knihovny). Poté do osgea potřebujeme dostat pip do osgeo4w. Postupujte podle [tohoto](https://trac.osgeo.org/osgeo4w/wiki/ExternalPythonPackages) návodu. Tedy, v nabídce start rozklikneme složku osgeo4w a pustíme *osgeo4w shell*, tedy příkazový řádek osgeo4w. Příkazem `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py` stáhneme instalační skript pipu a příkazem `python get-pip.py` ho spustíme.
+
+V tuto chvíli můžeme příkazem `pip install simplejson` nainstalovat modul *simplejson* (fungovalo by i použití příkazu *easy_install* `easy_install simplejson`, který je součástí balíčku *setuptools*, který je přímo v nabídce osgeo4w. Bal94ek 
