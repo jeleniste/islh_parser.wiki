@@ -7,6 +7,6 @@ Poté by se vám měl objevit nový plugin v nabídce instalovaných pluginů no
 
 ![Pluginy2](https://raw.githubusercontent.com/jeleniste/islh_parser/master/help/source/img/prohlizecka_1.png)
 
-
+Pro správné fungování (repektive, pro jakékoliv fungování) jsou nezbytné dva důležité pluginy. Plugin [simplejson](https://pypi.python.org/pypi/simplejson/) a plugin [lxml](http://lxml.de/). Pokud pracujete na linuxu, snadno je nainstalujete pomocí vašeho balíčkovacího systému, případně pomocí [pip](https://pip.pypa.io/en/stable/)
 
 ## Instalace na Windows
