@@ -11,5 +11,7 @@ Pro správné fungování (repektive, pro jakékoliv fungování) jsou nezbytné
 
 Pokud je máte, měli byste být schopni v pythonové konzoli qgisu napsat `from lxml import etree` a `import simplejson` bez toho, aby konzole vyplodila jakoukoliv otravnou hlášku.
 
+Poté stačí pouze zašrtnout plugin v nabídce instalovaných pluginů a na horní konzoli by vám měla přibýt roztomilá ionka. ![ikonka](https://raw.githubusercontent.com/jeleniste/islh_parser/master/icon.png]
+
 
 ## Instalace na Windows
