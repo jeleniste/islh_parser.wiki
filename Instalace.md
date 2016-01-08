@@ -1,4 +1,9 @@
+#Závislosti
+
+Plugin funguje v Qgisu 2.12 Lyon. Pro nižší verze není testován a 2.12 je v metadatech balíčku nastaveno jako nejnižší požadovaná verze, takže na nižším Qgisu se Vám plugin nepodaří pustit.
+
 # Instalace
+
 Instalace je snadná, na stránce https://github.com/jeleniste/islh_parser použijte tlačítko "Download ZIP". Na pravém kraji, nad seznamem složek. Tuto složku pak stačí rozbalit do adresáře s pluginy qgisu. Obvykle je to složka .qgis2/python/plugins ve vašem domovském adresáři.
 
 Poté by se vám měl objevit nový plugin v nabídce instalovaných pluginů nový plugin "prohlížečka LHPO".
