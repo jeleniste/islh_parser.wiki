@@ -1,6 +1,6 @@
 #Závislosti
 
-Plugin funguje v Qgisu 2.12 Lyon. Pro nižší verze není testován a 2.12 je v metadatech balíčku nastaveno jako nejnižší požadovaná verze, takže na nižším Qgisu se Vám plugin nepodaří pustit.
+Plugin funguje v Qgisu 2.12 Lyon. Pro nižší verze není testován a 2.12 je v metadatech balíčku nastaveno jako nejnižší požadovaná verze, takže na nižším Qgisu se Vám plugin nepodaří spustit.
 
 # Instalace
 
