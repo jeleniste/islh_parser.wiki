@@ -1,0 +1,1 @@
+[Videomanuál](https://youtu.be/k76a1AyYfJw)
