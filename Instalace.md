@@ -1,4 +1,5 @@
 # Stará verze WIKI - plugin byl přepsán pro verzi Qgisu 3 - pluginy jsou uloženy jinde a je třeba instalovat balíčky pro python 3
+Balíčky jsou (na linuxu) uloženy ve složce ~/.local/share/QGIS/QGIS3/profiles/default/python/plugins/
 
 # Závislosti
 
