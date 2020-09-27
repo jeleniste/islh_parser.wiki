@@ -1,3 +1,5 @@
+# Stará verze WIKI - plugin byl přepsán pro verzi Qgisu 3 - pluginy jsou uloženy jinde a je třeba instalovat balíčky pro python 3
+
 # Závislosti
 
 Plugin funguje v Qgisu 2.12 Lyon. Pro nižší verze není testován a 2.12 je v metadatech balíčku nastaveno jako nejnižší požadovaná verze, takže na nižším Qgisu se Vám plugin nepodaří spustit.
